@@ -12,8 +12,8 @@
       --border: #e2e8f0;
       --radius-md: 10px;
       --radius-lg: 14px;
-      --font-sans: &#39;Plus Jakarta Sans&#39, system-ui, -apple-system, sans-serif;
-      --font-mono: &#39;JetBrains Mono&#39, ui-monospace, monospace;
+      --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 }
 
     *, *::before, *::after {
